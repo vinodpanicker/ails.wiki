@@ -13,7 +13,7 @@ Some of the Top level projects are
 
 ### 2. RAILS2XAILSGenerator
 ```
-    This Project would have the Groovy DSL's used to build the AILS specific Code Generation DSL's from an existing RAILS Project.
+    This Project would have the Groovy DSL's used to build the XAILS specific Code Generation DSL's from an existing RAILS Project.
 ```
 
 ### 3. XAILSTools
